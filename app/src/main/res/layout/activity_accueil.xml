@@ -1,0 +1,76 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    android:background="#F5F7FA">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AutoCare"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#1565C0"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenue dans votre espace"
+        android:textSize="16sp"
+        android:textColor="#555555"
+        android:layout_marginBottom="35dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mes véhicules"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#1565C0"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnAjouterVehicule"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Ajouter un véhicule"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#1565C0"
+        android:layout_marginBottom="30dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Entretiens"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#1565C0"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnPlanifierEntretien"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Planifier un entretien"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#1565C0"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnVoirEntretiens"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Voir mes entretiens"
+        android:textSize="16sp"
+        android:textColor="#1565C0"
+        android:backgroundTint="#FFFFFF"/>
+
+</LinearLayout>
